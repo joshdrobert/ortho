@@ -75,3 +75,93 @@ Perpendicular height ÷ patellar articular length
 [Current clinical, radiological and treatment perspectives of patellofemoral pain syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC6223269/)
 
 [Further reading on PubMed](https://pubmed.ncbi.nlm.nih.gov/8775124/)
+
+## Additional measures
+
+### [Glenoid track width](./glenoid-track/)
+
+0.83 × intact diameter − defect
+
+Intact glenoid diameter (mm): 30.0, Anterior defect width (mm): 5.0 → 19.9 mm
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC10427601/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12638646/)
+
+### [Acromion index](./acromion-index/)
+
+Acromial distance ÷ humeral distance
+
+Glenoid plane to lateral acromion (mm): 35.0, Glenoid plane to lateral humeral head (mm): 50.0 → 0.7 ratio
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC7058845/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3639339/)
+
+### [Torg–Pavlov ratio](./torg-pavlov/)
+
+Sagittal canal diameter ÷ body diameter
+
+Canal diameter (mm): 14.0, Body diameter (mm): 20.0 → 0.7 ratio
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC10427602/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12190962/)
+
+### [Canal flare index](./canal-flare/)
+
+Proximal width ÷ isthmus width
+
+Proximal canal width (mm): 40.0, Isthmus canal width (mm): 10.0 → 4.0 ratio
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC7752006/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2864431/)
+
+### [Quadriceps limb symmetry](./quadriceps-symmetry/)
+
+100 × involved ÷ uninvolved
+
+Involved limb (N·m): 144.0, Uninvolved limb (N·m): 180.0 → 80.0 %
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC11144673/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12049367/)
+
+### [Tip–apex distance](./tip-apex/)
+
+True diameter × (AP distance ÷ AP diameter + lateral distance ÷ lateral diameter)
+
+AP tip to apex (mm): 12.0, Lateral tip to apex (mm): 15.0, AP apparent screw diameter (mm): 12.0, Lateral apparent screw diameter (mm): 15.0, True screw diameter (mm): 10.0 → 20.0 mm
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC12842975/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4574428/)
+
+### [PI–LL mismatch](./pi-ll/)
+
+Pelvic incidence − lumbar lordosis
+
+Pelvic incidence (°): 55.0, L1–S1 lordosis (°): 42.0 → 13.0 °
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038727/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7410780/)
+
+### [L4–L5 slip percentage](./lumbar-slip/)
+
+100 × translation ÷ L5 endplate width
+
+Anterior translation (mm): 8.0, L5 upper endplate width (mm): 40.0 → 20.0 %
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8083840/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8432229/)
+
+### [Vertebral height ratio](./vertebral-height/)
+
+100 × anterior ÷ posterior
+
+Anterior body height (mm): 18.0, Posterior body height (mm): 24.0 → 75.0 %
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC8752700/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6530246/)
+
+### [External fixation index](./fixation-index/)
+
+Days in frame ÷ length gained
+
+Days in frame (integer): 180.0, Length gained (cm): 6.0 → 30.0 days/cm
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC3302046/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3048285/)
+
+### [Acetabular depth index](./acetabular-depth/)
+
+100 × depth ÷ width
+
+Acetabular depth (mm): 25.0, Acetabular width (mm): 50.0 → 50.0 %
+
+[Method](https://pmc.ncbi.nlm.nih.gov/articles/PMC9676624/) · [Related study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13369436/)
